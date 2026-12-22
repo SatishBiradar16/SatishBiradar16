@@ -1,0 +1,92 @@
+{
+  "username": "SatishBiradar16",
+  "name": "SATISH",
+  "role": "Aspiring Data Analyst | Python Developer | AI/ML Enthusiast",
+  "location": "Bengaluru, Karnataka, India",
+  "accent": null,
+  "sample": {
+    "stack": false
+  },
+  "about": [
+    {
+      "message": "Building data-driven solutions and interactive analytics projects",
+      "date": "now"
+    },
+    {
+      "message": "Learning Python, SQL, Excel, Power BI and data visualization",
+      "date": "learning"
+    },
+    {
+      "message": "Built AI-powered web apps and a computer vision surveillance project",
+      "date": "shipped"
+    },
+    {
+      "message": "Started in Computer Science Engineering, graduated",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "Jupyter Notebook",
+    "MySQL",
+    "Django",
+    "Git",
+    "GitHub",
+    "HTML",
+    "CSS",
+    "Machine Learning"
+  ],
+  "projects": [
+    {
+      "name": "Vision AI",
+      "link": "",
+      "description": "Suspicious activity detection using computer vision.",
+      "language": "Python",
+      "tags": [
+        "Vision",
+        "AI"
+      ]
+    },
+    {
+      "name": "Sales Dashboard",
+      "link": "",
+      "description": "Sales data analysis presented as a dashboard.",
+      "language": "Data Analysis",
+      "tags": [
+        "Sales",
+        "Dashboard"
+      ]
+    },
+    {
+      "name": "Customer Behavior",
+      "link": "",
+      "description": "Customer behavior analysis using Python.",
+      "language": "Python",
+      "tags": [
+        "Analytics"
+      ]
+    },
+    {
+      "name": "E-Commerce Analysis",
+      "link": "",
+      "description": "E-commerce data analysis using SQL.",
+      "language": "SQL",
+      "tags": [
+        "E-Commerce"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/SatishBiradar16",
+    "linkedin": "https://www.linkedin.com/in/satish-d-biradar-",
+    "email": "satishdbiradar16@gmail.com"
+  }
+}
